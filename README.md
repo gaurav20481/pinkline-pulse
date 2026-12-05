@@ -85,10 +85,8 @@ npm run dev
 
 Built with ❤️ on a moving Pune Metro train by:
 
-[Teammate 1 Name]
-
-[Teammate 2 Name]
-
-[Teammate 3 Name]
-
+Gaurav Kumar Ray
+Gautam Chaudhary 
+Aalok Sharma
+Atharva Sawant 
 Tags: #BuildWithGemini #GDGPune #DevFestPune2026 #PuneMetro
