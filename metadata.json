@@ -1,0 +1,11 @@
+{
+  "name": "PinkLine Pulse",
+  "description": "Pune Metro trip companion for Pink, Purple, and Aqua lines: live station & parking planner, two-QR interchange alerts, headphone & haptic arrival cues, Gemini Vision sign reader, and offline schedules.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
